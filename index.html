@@ -1,0 +1,485 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Zaman Al-Emaar Al-Dhahabi — General Trading & Contracting</title>
+<meta name="description" content="Zaman Al-Emaar Al-Dhahabi — general trading, construction materials, industrial raw materials and general contracting. Based in Kirkuk, Iraq.">
+<meta name="theme-color" content="#120d0a">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Inter:wght@300;400;500;600&family=Tajawal:wght@300;400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#120d0a; --brown:#1b1410; --brown-2:#241b16; --line:rgba(209,188,151,.16);
+  --gold:#d1bc97; --gold-hi:#e8d7b4; --gold-deep:#a88d5f; --cream:#f4efe6;
+  --text:rgba(244,239,230,.86); --muted:rgba(244,239,230,.58);
+  --display:"Cormorant Garamond", Georgia, serif; --body:"Inter", system-ui, sans-serif;
+  --pad:clamp(20px,5vw,72px); --max:1240px;
+}
+html[lang="ar"]{ --display:"Tajawal", sans-serif; --body:"Tajawal", sans-serif; }
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--ink);color:var(--text);font-family:var(--body);font-weight:300;line-height:1.7;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 var(--pad)}
+.eyebrow{display:inline-flex;align-items:center;gap:14px;font-size:12px;letter-spacing:.32em;text-transform:uppercase;color:var(--gold);font-weight:500}
+.eyebrow::before{content:"";width:34px;height:1px;background:var(--gold)}
+html[lang="ar"] .eyebrow{letter-spacing:0;font-size:15px}
+h1,h2,h3{font-family:var(--display);color:var(--cream);font-weight:500;line-height:1.08}
+html[lang="ar"] h1,html[lang="ar"] h2,html[lang="ar"] h3{font-weight:700;line-height:1.35}
+.gold{color:var(--gold)}
+em.gold{font-style:italic}
+html[lang="ar"] em.gold{font-style:normal}
+
+/* ---------- Nav ---------- */
+.nav{position:fixed;inset:0 0 auto 0;z-index:50;transition:background .4s,border-color .4s,padding .4s;border-bottom:1px solid transparent;padding:22px 0}
+.nav.scrolled{background:rgba(18,13,10,.86);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-color:var(--line);padding:12px 0}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:24px}
+.brand img{height:52px;width:auto;transition:height .4s}
+.nav.scrolled .brand img{height:42px}
+.menu{display:flex;align-items:center;gap:36px;font-size:13px;letter-spacing:.14em;text-transform:uppercase;font-weight:400}
+html[lang="ar"] .menu{letter-spacing:0;font-size:16px}
+.menu a{position:relative;color:var(--text);transition:color .3s}
+.menu a::after{content:"";position:absolute;inset:auto 0 -6px 0;height:1px;background:var(--gold);transform:scaleX(0);transition:transform .35s}
+.menu a:hover{color:var(--gold-hi)}
+.menu a:hover::after{transform:scaleX(1)}
+.lang{border:1px solid var(--line);background:transparent;color:var(--gold);padding:8px 16px;border-radius:40px;font:500 13px var(--body);cursor:pointer;transition:.3s}
+.lang:hover{background:var(--gold);color:var(--ink)}
+.burger{display:none;background:none;border:0;width:40px;height:40px;cursor:pointer;position:relative}
+.burger span{position:absolute;left:9px;right:9px;height:1.5px;background:var(--gold);transition:.3s}
+.burger span:nth-child(1){top:14px}.burger span:nth-child(2){top:24px}
+.nav.open .burger span:nth-child(1){top:19px;transform:rotate(45deg)}
+.nav.open .burger span:nth-child(2){top:19px;transform:rotate(-45deg)}
+
+/* ---------- Hero ---------- */
+.hero{position:relative;min-height:100svh;display:flex;align-items:center;overflow:hidden;isolation:isolate}
+.hero-bg{position:absolute;inset:0;z-index:-2;background:url(assets/hero.jpg) 82% 40%/cover no-repeat;transform:scale(1.08);animation:slowzoom 18s ease-out forwards}
+@keyframes slowzoom{to{transform:scale(1)}}
+.hero::before{content:"";position:absolute;inset:0;z-index:-1;background:
+  linear-gradient(90deg,rgba(18,13,10,.96) 0%,rgba(18,13,10,.82) 38%,rgba(18,13,10,.25) 75%,rgba(18,13,10,.45) 100%),
+  linear-gradient(0deg,var(--ink) 0%,transparent 30%)}
+html[dir="rtl"] .hero::before{background:
+  linear-gradient(270deg,rgba(18,13,10,.96) 0%,rgba(18,13,10,.82) 38%,rgba(18,13,10,.25) 75%,rgba(18,13,10,.45) 100%),
+  linear-gradient(0deg,var(--ink) 0%,transparent 30%)}
+html[dir="rtl"] .hero-bg{transform:scaleX(-1) scale(1.08);animation:slowzoomrtl 18s ease-out forwards}
+@keyframes slowzoomrtl{to{transform:scaleX(-1) scale(1)}}
+.hero .wrap{width:100%;padding-top:120px;padding-bottom:110px}
+.hero-inner{max-width:780px}
+.hero h1{font-size:clamp(44px,6.4vw,92px);margin:26px 0 28px;letter-spacing:-.01em}
+html[lang="ar"] .hero h1{font-size:clamp(40px,6vw,80px)}
+.hero p.lead{font-size:clamp(15px,1.4vw,17px);color:var(--muted);max-width:520px;letter-spacing:.02em}
+.tags{display:flex;flex-wrap:wrap;gap:10px;margin:30px 0 42px}
+.tags span{border:1px solid var(--line);padding:7px 16px;border-radius:40px;font-size:12.5px;color:var(--gold-hi);letter-spacing:.04em;background:rgba(209,188,151,.04)}
+html[lang="ar"] .tags span{font-size:14px;letter-spacing:0}
+.btns{display:flex;gap:14px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:12px;padding:16px 30px;border-radius:2px;font-size:13px;letter-spacing:.16em;text-transform:uppercase;font-weight:500;transition:.35s}
+html[lang="ar"] .btn{letter-spacing:0;font-size:16px}
+.btn-gold{background:linear-gradient(135deg,var(--gold-hi),var(--gold) 45%,var(--gold-deep));color:var(--ink)}
+.btn-gold:hover{box-shadow:0 14px 40px -12px rgba(209,188,151,.55);transform:translateY(-2px)}
+.btn-ghost{border:1px solid var(--line);color:var(--cream)}
+.btn-ghost:hover{border-color:var(--gold);color:var(--gold-hi)}
+.btn svg{width:16px;height:16px;transition:transform .3s}
+html[dir="rtl"] .btn svg{transform:scaleX(-1)}
+.btn:hover svg{transform:translateX(4px)}
+html[dir="rtl"] .btn:hover svg{transform:scaleX(-1) translateX(4px)}
+.scroll-cue{position:absolute;bottom:34px;left:50%;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:10px;font-size:10px;letter-spacing:.3em;color:var(--muted);text-transform:uppercase}
+.scroll-cue i{width:1px;height:46px;background:linear-gradient(var(--gold),transparent);animation:drip 2.2s infinite}
+@keyframes drip{0%{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}51%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
+
+@media (min-width:821px){
+  .hero-bg{inset:0 0 0 32%}
+  html[dir="rtl"] .hero-bg{inset:0 32% 0 0}
+}
+/* ---------- Marquee ---------- */
+.marquee{background:linear-gradient(90deg,var(--gold-deep),var(--gold) 50%,var(--gold-deep));color:var(--ink);overflow:hidden;padding:18px 0;border-block:1px solid var(--gold-hi)}
+.marquee .track{display:flex;width:max-content;animation:marq 38s linear infinite}
+html[dir="rtl"] .marquee .track{animation-name:marqrtl}
+.marquee span{font-family:var(--display);font-size:clamp(20px,2.4vw,28px);font-weight:600;white-space:nowrap;padding:0 28px;display:flex;align-items:center;gap:56px}
+.marquee span::after{content:"";width:10px;height:10px;background:var(--ink);transform:rotate(45deg)}
+@keyframes marq{to{transform:translateX(-50%)}}
+@keyframes marqrtl{to{transform:translateX(50%)}}
+
+/* ---------- Sections ---------- */
+section{position:relative}
+.section{padding:clamp(90px,12vw,160px) 0}
+.sec-head{display:flex;justify-content:space-between;align-items:flex-end;gap:40px;margin-bottom:64px;flex-wrap:wrap}
+.sec-head h2{font-size:clamp(38px,5vw,66px);margin-top:18px;max-width:640px}
+.sec-head p{max-width:400px;color:var(--muted)}
+
+/* About */
+.about{background:radial-gradient(ellipse at 85% 20%,rgba(209,188,151,.07),transparent 55%),var(--ink)}
+.about-grid{display:grid;grid-template-columns:1.05fr 1fr;gap:clamp(40px,7vw,110px);align-items:center}
+.about-visual{position:relative;aspect-ratio:4/5;border:1px solid var(--line);background:
+  linear-gradient(160deg,var(--brown-2),var(--ink));overflow:hidden;display:grid;place-items:center}
+.about-visual::before{content:"";position:absolute;inset:18px;border:1px solid var(--line)}
+.about-visual .mark{width:52%;filter:drop-shadow(0 30px 60px rgba(0,0,0,.6));animation:float 7s ease-in-out infinite}
+@keyframes float{50%{transform:translateY(-12px)}}
+.about-visual .grid-lines{position:absolute;inset:0;background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:56px 56px;mask-image:radial-gradient(circle at center,#000 10%,transparent 70%);opacity:.5}
+.about-visual .badge{position:absolute;bottom:40px;inset-inline-start:40px;font-family:var(--display);color:var(--gold);font-size:15px;letter-spacing:.2em;text-transform:uppercase}
+html[lang="ar"] .about-visual .badge{letter-spacing:0;font-size:18px}
+.about h2{font-size:clamp(36px,4.4vw,58px);margin:18px 0 28px}
+.about p.body{font-size:17px;color:var(--text);margin-bottom:40px}
+html[lang="ar"] .about p.body{font-size:19px;line-height:1.9}
+.pillars{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line)}
+.pillar{padding:26px 18px 0 0}
+html[dir="rtl"] .pillar{padding:26px 0 0 18px}
+.pillar b{display:block;font-family:var(--display);color:var(--gold);font-size:24px;font-weight:500;margin-bottom:4px}
+html[lang="ar"] .pillar b{font-size:21px;font-weight:700}
+.pillar small{font-size:13.5px;color:var(--muted);line-height:1.5;display:block}
+html[lang="ar"] .pillar small{font-size:15px}
+
+/* Services */
+.services{background:var(--brown);border-block:1px solid var(--line)}
+.svc-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1px;background:var(--line);border:1px solid var(--line)}
+.svc{position:relative;background:var(--brown);padding:clamp(34px,4vw,56px);overflow:hidden;transition:background .5s;min-height:340px;display:flex;flex-direction:column}
+.svc::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at var(--mx,80%) var(--my,0%),rgba(209,188,151,.13),transparent 50%);opacity:0;transition:opacity .5s}
+.svc:hover{background:var(--brown-2)}
+.svc:hover::before{opacity:1}
+.svc .top{display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:auto}
+.svc .num{font-family:"Cormorant Garamond",serif;font-size:15px;color:var(--gold-deep);letter-spacing:.2em}
+.svc .icon{width:62px;height:62px;color:var(--gold);transition:transform .6s cubic-bezier(.2,.8,.2,1)}
+.svc:hover .icon{transform:rotate(-8deg) scale(1.08)}
+.svc h3{font-size:clamp(28px,2.8vw,38px);margin:48px 0 14px;position:relative}
+.svc p{color:var(--muted);max-width:470px;position:relative}
+html[lang="ar"] .svc p{font-size:17px;line-height:1.9}
+.svc .bar{position:absolute;bottom:0;inset-inline-start:0;height:2px;width:100%;background:linear-gradient(90deg,var(--gold),transparent);transform:scaleX(0);transform-origin:left;transition:transform .7s cubic-bezier(.2,.8,.2,1)}
+html[dir="rtl"] .svc .bar{transform-origin:right;background:linear-gradient(270deg,var(--gold),transparent)}
+.svc:hover .bar{transform:scaleX(1)}
+
+/* Approach */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(20px,3vw,40px);counter-reset:s}
+.step{position:relative;padding-top:36px;border-top:1px solid var(--line)}
+.step::before{counter-increment:s;content:"0" counter(s);position:absolute;top:-1px;inset-inline-start:0;padding-top:12px;border-top:1px solid var(--gold);width:60px;font:500 14px "Cormorant Garamond",serif;color:var(--gold);letter-spacing:.2em}
+.step h3{font-size:30px;margin:20px 0 10px}
+.step p{color:var(--muted)}
+html[lang="ar"] .step p{font-size:17px}
+
+/* CTA band */
+.cta{position:relative;overflow:hidden;border-block:1px solid var(--line);background:linear-gradient(120deg,var(--brown-2),var(--ink) 60%)}
+.cta .wrap{display:flex;align-items:center;justify-content:space-between;gap:40px;padding-block:clamp(70px,9vw,110px);flex-wrap:wrap}
+.cta h2{font-size:clamp(34px,4.6vw,60px);max-width:720px}
+.cta .ghost-mark{position:absolute;inset-inline-end:-60px;top:50%;transform:translateY(-50%);width:420px;opacity:.06;pointer-events:none}
+
+/* Contact */
+.contact-grid{display:grid;grid-template-columns:1fr 1.1fr;gap:clamp(30px,5vw,70px);align-items:stretch}
+.cards{display:grid;gap:1px;background:var(--line);border:1px solid var(--line)}
+.card{background:var(--ink);padding:30px 32px;display:flex;gap:22px;align-items:flex-start;transition:background .35s}
+a.card:hover{background:var(--brown-2)}
+.card .ic{flex:none;width:46px;height:46px;border:1px solid var(--line);display:grid;place-items:center;color:var(--gold);border-radius:50%}
+.card .ic svg{width:20px;height:20px}
+.card small{display:block;font-size:11.5px;letter-spacing:.26em;text-transform:uppercase;color:var(--gold-deep);margin-bottom:6px;font-weight:500}
+html[lang="ar"] .card small{letter-spacing:0;font-size:14px}
+.card .val{color:var(--cream);font-size:17px;line-height:1.55;word-break:break-word}
+html[lang="ar"] .card .val{font-size:18px}
+.card .ltr{direction:ltr;unicode-bidi:isolate;display:inline-block}
+.map{position:relative;border:1px solid var(--line);min-height:440px;overflow:hidden;background:var(--brown)}
+.map iframe{position:absolute;inset:0;width:100%;height:100%;border:0;filter:grayscale(1) invert(.92) sepia(.35) hue-rotate(-12deg) contrast(.9) brightness(.92)}
+.map .pin{position:absolute;inset-inline-start:20px;bottom:20px;background:rgba(18,13,10,.9);backdrop-filter:blur(8px);border:1px solid var(--line);padding:14px 18px;font-size:13px;color:var(--gold-hi);display:flex;gap:10px;align-items:center}
+.map .pin i{width:8px;height:8px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 0 rgba(209,188,151,.6);animation:ping 2s infinite}
+@keyframes ping{70%{box-shadow:0 0 0 12px rgba(209,188,151,0)}100%{box-shadow:0 0 0 0 rgba(209,188,151,0)}}
+
+/* Footer */
+footer{border-top:1px solid var(--line);padding:60px 0 34px;background:#0d0907}
+.foot{display:flex;justify-content:space-between;align-items:center;gap:30px;flex-wrap:wrap}
+.foot img{height:64px;width:auto}
+.foot .tag{font-family:var(--display);font-size:22px;color:var(--gold);font-style:italic}
+html[lang="ar"] .foot .tag{font-style:normal;font-size:20px}
+.foot-bottom{margin-top:44px;padding-top:24px;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;font-size:13px;color:var(--muted)}
+.foot-bottom a:hover{color:var(--gold)}
+
+/* Reveal */
+.js .rv{opacity:0;transform:translateY(34px);transition:opacity 1s cubic-bezier(.2,.8,.2,1),transform 1s cubic-bezier(.2,.8,.2,1)}
+.js .rv.in{opacity:1;transform:none}
+.rv.d1{transition-delay:.1s}.rv.d2{transition-delay:.2s}.rv.d3{transition-delay:.3s}
+
+/* ---------- Responsive ---------- */
+@media (max-width:960px){
+  .about-grid,.contact-grid{grid-template-columns:1fr}
+  .about-visual{aspect-ratio:16/11}
+  .steps{grid-template-columns:1fr}
+}
+@media (max-width:820px){
+  .burger{display:block}
+  .menu{position:fixed;inset:0;background:rgba(18,13,10,.97);backdrop-filter:blur(10px);flex-direction:column;justify-content:center;gap:30px;font-size:16px;opacity:0;pointer-events:none;transition:opacity .4s;z-index:-1}
+  .nav.open .menu{opacity:1;pointer-events:auto}
+  .svc-grid{grid-template-columns:1fr}
+  .svc{min-height:0}
+  .brand img{height:42px}
+  .hero::before{background:linear-gradient(0deg,var(--ink) 8%,rgba(18,13,10,.78) 55%,rgba(18,13,10,.55)) !important}
+  .hero-bg{background-position:62% 30%}
+}
+@media (max-width:560px){
+  .pillars{grid-template-columns:1fr}
+  .pillar{padding:20px 0 0 !important}
+  .card{padding:24px 20px;gap:16px}
+  .map{min-height:320px}
+  .scroll-cue{display:none}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none !important;transition:none !important}
+  .js .rv{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <div class="wrap">
+    <a href="#top" class="brand" aria-label="Zaman Al-Emaar Al-Dhahabi"><img src="assets/logo.png" alt="Zaman Al-Emaar Al-Dhahabi"></a>
+    <nav class="menu" id="menu">
+      <a href="#top" data-i18n="nav_home">Home</a>
+      <a href="#about" data-i18n="nav_about">About</a>
+      <a href="#services" data-i18n="nav_services">Services</a>
+      <a href="#contact" data-i18n="nav_contact">Contact</a>
+      <button class="lang" id="lang" type="button">العربية</button>
+    </nav>
+    <button class="burger" id="burger" aria-label="Menu"><span></span><span></span></button>
+  </div>
+</header>
+
+<main id="top">
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-bg" role="img" aria-label="Zaman Al-Emaar gold logo in a boardroom"></div>
+    <div class="wrap">
+      <div class="hero-inner">
+        <span class="eyebrow rv" data-i18n="hero_eyebrow">Zaman Al-Emaar Al-Dhahabi · Kirkuk, Iraq</span>
+        <h1 class="rv d1" data-i18n-html="hero_title">Building the Future,<br><em class="gold">Supplying the Foundation</em></h1>
+        <div class="tags rv d2">
+          <span data-i18n="s1">General Trading</span>
+          <span data-i18n="s2">Construction Materials</span>
+          <span data-i18n="s3">Industrial Raw Materials</span>
+          <span data-i18n="s4">General Contracting</span>
+        </div>
+        <div class="btns rv d3">
+          <a class="btn btn-gold" href="#services"><span data-i18n="cta_services">Explore our services</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 12h16M14 6l6 6-6 6"/></svg></a>
+          <a class="btn btn-ghost" href="#contact" data-i18n="cta_contact">Contact us</a>
+        </div>
+      </div>
+    </div>
+    <div class="scroll-cue"><span data-i18n="scroll">Scroll</span><i></i></div>
+  </section>
+
+  <!-- MARQUEE -->
+  <div class="marquee" aria-hidden="true"><div class="track" id="track"></div></div>
+
+  <!-- ABOUT -->
+  <section class="section about" id="about">
+    <div class="wrap about-grid">
+      <div class="about-visual rv">
+        <div class="grid-lines"></div>
+        <img class="mark" src="assets/mark.png" alt="">
+        <span class="badge" data-i18n="about_badge">Est. in Iraq</span>
+      </div>
+      <div>
+        <span class="eyebrow rv" data-i18n="about_eyebrow">Who we are</span>
+        <h2 class="rv d1" data-i18n-html="about_title">A trusted name in Iraq's <em class="gold">construction &amp; industrial</em> trade</h2>
+        <p class="body rv d2" data-i18n="about_body">Zaman Al-Emaar Al-Dhahabi is a trusted name in Iraq's construction and industrial trading sector. Based in Kirkuk, we specialize in supplying high-quality construction materials, industrial raw materials, and delivering comprehensive general contracting services. Our commitment to excellence and reliability has made us a preferred partner for projects across the region.</p>
+        <div class="pillars rv d3">
+          <div class="pillar"><b data-i18n="p1">Quality</b><small data-i18n="p1d">Consistent, project-grade materials</small></div>
+          <div class="pillar"><b data-i18n="p2">Reliability</b><small data-i18n="p2d">Dependable supply and delivery</small></div>
+          <div class="pillar"><b data-i18n="p3">Nationwide</b><small data-i18n="p3d">Serving projects across Iraq</small></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="section services" id="services">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="eyebrow rv" data-i18n="svc_eyebrow">Our services</span>
+          <h2 class="rv d1" data-i18n-html="svc_title">Four divisions, <em class="gold">one standard</em></h2>
+        </div>
+        <p class="rv d2" data-i18n="svc_intro">From sourcing raw materials to handing over finished buildings — a single partner across the full construction chain.</p>
+      </div>
+      <div class="svc-grid">
+        <article class="svc rv">
+          <div class="top"><span class="num">01</span>
+            <svg class="icon" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="32" cy="32" r="22"/><path d="M10 32h44M32 10c7 7 7 37 0 44M32 10c-7 7-7 37 0 44"/><path d="M50 14l6-2-2 6M56 12l-8 8" stroke-linecap="round"/></svg></div>
+          <h3 data-i18n="s1">General Trading</h3>
+          <p data-i18n="s1d">We facilitate the import and distribution of essential goods and materials across Iraq, connecting global suppliers with local demand through efficient logistics and trusted partnerships.</p>
+          <span class="bar"></span>
+        </article>
+        <article class="svc rv d1">
+          <div class="top"><span class="num">02</span>
+            <svg class="icon" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M8 52h48"/><rect x="12" y="36" width="16" height="16"/><rect x="28" y="36" width="16" height="16"/><rect x="20" y="20" width="16" height="16"/><path d="M48 52V14M44 14h12M48 22l8-8"/></svg></div>
+          <h3 data-i18n="s2l">Construction Materials Supply</h3>
+          <p data-i18n="s2d">From cement and steel rebar to aggregates and finishing materials — we supply the building blocks of Iraq's infrastructure with consistent quality and competitive pricing.</p>
+          <span class="bar"></span>
+        </article>
+        <article class="svc rv">
+          <div class="top"><span class="num">03</span>
+            <svg class="icon" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M8 54V30l12 8v-8l12 8v-8l12 8V12h10v42z"/><path d="M14 46h6M26 46h6M38 46h6"/><path d="M47 8c0-3 3-3 3-6M52 8c0-3 3-3 3-6"/></svg></div>
+          <h3 data-i18n="s3">Industrial Raw Materials</h3>
+          <p data-i18n="s3d">We source and deliver industrial-grade raw materials including chemicals, metals, and mineral resources to factories, plants, and manufacturing facilities across the country.</p>
+          <span class="bar"></span>
+        </article>
+        <article class="svc rv d1">
+          <div class="top"><span class="num">04</span>
+            <svg class="icon" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M6 56h52"/><path d="M14 56V22h22v34"/><path d="M14 30h22M14 38h22M14 46h22M25 22v34"/><path d="M36 10h22M44 10v46M44 10l-8 12M58 10v8"/></svg></div>
+          <h3 data-i18n="s4">General Contracting</h3>
+          <p data-i18n="s4d">Our experienced contracting division manages construction projects from planning through completion, delivering infrastructure, commercial, and industrial builds with precision and accountability.</p>
+          <span class="bar"></span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- APPROACH -->
+  <section class="section" id="approach">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="eyebrow rv" data-i18n="ap_eyebrow">How we work</span>
+          <h2 class="rv d1" data-i18n-html="ap_title">From source <em class="gold">to site</em></h2>
+        </div>
+      </div>
+      <div class="steps">
+        <div class="step rv"><h3 data-i18n="st1">Source</h3><p data-i18n="st1d">We connect with global and local suppliers to secure the right materials at competitive prices.</p></div>
+        <div class="step rv d1"><h3 data-i18n="st2">Supply</h3><p data-i18n="st2d">Efficient logistics move materials to factories, plants and job sites on schedule.</p></div>
+        <div class="step rv d2"><h3 data-i18n="st3">Build</h3><p data-i18n="st3d">Our contracting team takes projects from planning through completion with precision.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta">
+    <img class="ghost-mark" src="assets/mark.png" alt="">
+    <div class="wrap">
+      <h2 class="rv" data-i18n-html="cta_title">Building Iraq's future, <em class="gold">one project at a time.</em></h2>
+      <a class="btn btn-gold rv d1" href="#contact"><span data-i18n="cta_talk">Start a conversation</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 12h16M14 6l6 6-6 6"/></svg></a>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section" id="contact">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="eyebrow rv" data-i18n="ct_eyebrow">Get in touch</span>
+          <h2 class="rv d1" data-i18n-html="ct_title">Visit our <em class="gold">Kirkuk office</em></h2>
+        </div>
+        <p class="rv d2" data-i18n="ct_intro">Get in touch for supply enquiries, quotations or contracting partnerships.</p>
+      </div>
+      <div class="contact-grid">
+        <div class="cards rv">
+          <div class="card">
+            <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22s7-6.2 7-12a7 7 0 10-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg></span>
+            <div><small data-i18n="lbl_addr">Address</small><div class="val" data-i18n-html="addr">Kirkuk, Kirkuk Ring Road, Bavian Boulevard,<br>1st Floor, Apartment No. B13</div></div>
+          </div>
+          <a class="card" href="tel:+9647701528979">
+            <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 005 5L15 12l5 2v4a2 2 0 01-2 2A16 16 0 013 5a2 2 0 012-2z"/></svg></span>
+            <div><small data-i18n="lbl_phone">Phone</small><div class="val"><span class="ltr">+964 770 152 8979</span></div></div>
+          </a>
+          <a class="card" href="mailto:Zamoo.zaher@zaman-alemaar.com">
+            <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="5" width="18" height="14" rx="1"/><path d="M3 7l9 6 9-6"/></svg></span>
+            <div><small data-i18n="lbl_email">Email</small><div class="val"><span class="ltr">Zamoo.zaher@zaman-alemaar.com</span></div></div>
+          </a>
+          <a class="card" href="https://www.zaman-alemaar.com" target="_blank" rel="noopener">
+            <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg></span>
+            <div><small data-i18n="lbl_web">Website</small><div class="val"><span class="ltr">www.zaman-alemaar.com</span></div></div>
+          </a>
+        </div>
+        <div class="map rv d1">
+          <iframe title="Map — Bavian Boulevard, Kirkuk" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Bavian+Boulevard,+Kirkuk,+Iraq&z=14&output=embed"></iframe>
+          <div class="pin"><i></i><span data-i18n="pin">Bavian Boulevard · Kirkuk</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <img src="assets/logo.png" alt="Zaman Al-Emaar Al-Dhahabi">
+      <span class="tag" data-i18n="tagline">Building Iraq's future, one project at a time.</span>
+    </div>
+    <div class="foot-bottom">
+      <span data-i18n="copy">© 2026 Zaman Al-Emaar Al-Dhahabi. All rights reserved.</span>
+      <a href="#top" data-i18n="back">Back to top ↑</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+document.documentElement.classList.add('js');
+const AR = {
+  nav_home:"الرئيسية", about_eyebrow:"من نحن", ct_eyebrow:"تواصل معنا", nav_about:"من نحن", nav_services:"خدماتنا", nav_contact:"اتصل بنا",
+  hero_eyebrow:"زمن الاعمار الذهبي · كركوك، العراق",
+  hero_title:'نبني المستقبل،<br><em class="gold">ونوفر الأساس</em>',
+  s1:"التجارة العامة", s2:"مواد البناء", s3:"المواد الخام الصناعية", s4:"المقاولات العامة", s2l:"توريد مواد البناء",
+  cta_services:"استكشف خدماتنا", cta_contact:"اتصل بنا",
+  about_badge:"شركة عراقية",
+  about_title:'اسم موثوق في قطاع <em class="gold">البناء والتجارة الصناعية</em> في العراق',
+  about_body:"زمن الاعمار الذهبي هو اسم موثوق في قطاع البناء والتجارة الصناعية في العراق. مقرنا في كركوك، نتخصص في توريد مواد البناء عالية الجودة والمواد الخام الصناعية وتقديم خدمات المقاولات العامة الشاملة. التزامنا بالتميز والموثوقية جعلنا شريكاً مفضلاً للمشاريع في جميع أنحاء المنطقة.",
+  p1:"الجودة", p1d:"مواد ثابتة الجودة تليق بالمشاريع", p2:"الموثوقية", p2d:"توريد وتسليم يمكن الاعتماد عليه", p3:"في كل العراق", p3d:"نخدم المشاريع في جميع أنحاء البلاد",
+  svc_eyebrow:"خدماتنا", svc_title:'أربعة أقسام، <em class="gold">معيار واحد</em>',
+  svc_intro:"من توريد المواد الخام إلى تسليم المباني المنجزة — شريك واحد عبر سلسلة البناء بأكملها.",
+  s1d:"نسهّل استيراد وتوزيع السلع والمواد الأساسية في جميع أنحاء العراق، ونربط الموردين العالميين بالطلب المحلي من خلال الخدمات اللوجستية الفعالة والشراكات الموثوقة.",
+  s2d:"من الأسمنت وحديد التسليح إلى الركام ومواد التشطيب — نوفر اللبنات الأساسية للبنية التحتية في العراق بجودة ثابتة وأسعار تنافسية.",
+  s3d:"نوفر ونسلّم المواد الخام الصناعية بما في ذلك المواد الكيميائية والمعادن والموارد المعدنية للمصانع والمنشآت التصنيعية في جميع أنحاء البلاد.",
+  s4d:"يدير قسم المقاولات ذو الخبرة لدينا مشاريع البناء من التخطيط حتى الإنجاز، وتقديم المشاريع التحتية والتجارية والصناعية بدقة ومسؤولية.",
+  ap_eyebrow:"كيف نعمل", ap_title:'من المصدر <em class="gold">إلى الموقع</em>',
+  st1:"التوريد", st1d:"نتواصل مع الموردين العالميين والمحليين لتأمين المواد المناسبة بأسعار تنافسية.",
+  st2:"الإمداد", st2d:"خدمات لوجستية فعالة تنقل المواد إلى المصانع والمنشآت ومواقع العمل في الوقت المحدد.",
+  st3:"البناء", st3d:"يتولى فريق المقاولات لدينا المشاريع من التخطيط حتى الإنجاز بدقة عالية.",
+  cta_title:'نبني مستقبل العراق، <em class="gold">مشروعاً تلو الآخر.</em>', cta_talk:"تواصل معنا",
+  ct_title:'زوروا <em class="gold">مكتبنا في كركوك</em>', ct_intro:"تواصلوا معنا لطلبات التوريد وعروض الأسعار وشراكات المقاولات.",
+  lbl_addr:"العنوان", lbl_phone:"الهاتف", lbl_email:"البريد الإلكتروني", lbl_web:"الموقع الإلكتروني",
+  addr:"العراق - كركوك - طريق كركوك الدائري، شارع بافيان،<br>الطابق الأول، شقة رقم B13",
+  pin:"شارع بافيان · كركوك",
+  tagline:"نبني مستقبل العراق، مشروعاً تلو الآخر.",
+  copy:"© 2026 زمن الاعمار الذهبي. جميع الحقوق محفوظة.", back:"العودة للأعلى ↑", scroll:"مرر"
+};
+const EN = {};
+document.querySelectorAll('[data-i18n]').forEach(el=>EN[el.dataset.i18n]=el.textContent);
+document.querySelectorAll('[data-i18n-html]').forEach(el=>EN[el.dataset.i18nHtml]=el.innerHTML);
+
+const MARQ = {
+  en:["General Trading","Construction Materials","Industrial Raw Materials","General Contracting","Cement & Steel Rebar","Aggregates","Finishing Materials"],
+  ar:["التجارة العامة","مواد البناء","المواد الخام الصناعية","المقاولات العامة","الأسمنت وحديد التسليح","الركام","مواد التشطيب"]
+};
+function setLang(l){
+  const ar = l==='ar', d = ar?AR:EN;
+  document.documentElement.lang = l; document.documentElement.dir = ar?'rtl':'ltr';
+  document.querySelectorAll('[data-i18n]').forEach(el=>{ if(d[el.dataset.i18n]) el.textContent=d[el.dataset.i18n]; });
+  document.querySelectorAll('[data-i18n-html]').forEach(el=>{ if(d[el.dataset.i18nHtml]) el.innerHTML=d[el.dataset.i18nHtml]; });
+  document.getElementById('lang').textContent = ar?'English':'العربية';
+  document.title = ar ? 'زمن الاعمار الذهبي — تجارة عامة ومقاولات' : 'Zaman Al-Emaar Al-Dhahabi — General Trading & Contracting';
+  const items = MARQ[l].map(t=>`<span>${t}</span>`).join('');
+  document.getElementById('track').innerHTML = items+items+items+items;
+  try{ localStorage.setItem('zaman-lang', l); }catch(e){}
+}
+document.getElementById('lang').onclick = ()=>{ setLang(document.documentElement.lang==='ar'?'en':'ar'); nav.classList.remove('open'); };
+let saved='en'; try{ saved = localStorage.getItem('zaman-lang')||'en'; }catch(e){}
+setLang(saved);
+
+const nav = document.getElementById('nav');
+const onScroll = ()=>nav.classList.toggle('scrolled', scrollY>40);
+addEventListener('scroll', onScroll, {passive:true}); onScroll();
+document.getElementById('burger').onclick = ()=>nav.classList.toggle('open');
+document.querySelectorAll('.menu a').forEach(a=>a.addEventListener('click',()=>nav.classList.remove('open')));
+
+// reveal on scroll (with fail-safe)
+const rvs = document.querySelectorAll('.rv');
+if('IntersectionObserver' in window){
+  const io = new IntersectionObserver(es=>es.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target);} }),{threshold:.12, rootMargin:'0px 0px -40px 0px'});
+  rvs.forEach(el=>io.observe(el));
+} else rvs.forEach(el=>el.classList.add('in'));
+setTimeout(()=>document.querySelectorAll('.hero .rv').forEach(el=>el.classList.add('in')),60);
+
+// service card glow follows the pointer
+document.querySelectorAll('.svc').forEach(c=>c.addEventListener('pointermove',e=>{
+  const r=c.getBoundingClientRect();
+  c.style.setProperty('--mx',((e.clientX-r.left)/r.width*100)+'%');
+  c.style.setProperty('--my',((e.clientY-r.top)/r.height*100)+'%');
+}));
+</script>
+</body>
+</html>
